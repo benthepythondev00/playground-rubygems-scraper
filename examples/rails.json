@@ -1,0 +1,56 @@
+[
+  {
+    "package_id": "rails",
+    "name": "rails",
+    "description": "Ruby on Rails is a full-stack web framework optimized for programmer happiness and sustainable productivity. It encourages beautiful code by favoring convention over configuration.",
+    "downloads": 833775245,
+    "version": "8.1.4.1",
+    "version_downloads": 10001710,
+    "authors": "David Heinemeier Hansson",
+    "licenses": [
+      "MIT"
+    ],
+    "project_uri": "https://rubygems.org/gems/rails",
+    "source_code_uri": "https://github.com/rails/rails/tree/v8.1.4.1",
+    "homepage_uri": "https://rubyonrails.org",
+    "documentation_uri": "https://api.rubyonrails.org/v8.1.4.1/",
+    "source": "RubyGems",
+    "search": "rails"
+  },
+  {
+    "package_id": "rails-i18n",
+    "name": "rails-i18n",
+    "description": "A set of common locale data and translations to internationalize and/or localize your Rails applications.",
+    "downloads": 150878529,
+    "version": "8.1.2",
+    "version_downloads": 230605,
+    "authors": "Rails I18n Group",
+    "licenses": [
+      "MIT"
+    ],
+    "project_uri": "https://rubygems.org/gems/rails-i18n",
+    "source_code_uri": null,
+    "homepage_uri": "https://github.com/svenfuchs/rails-i18n",
+    "documentation_uri": null,
+    "source": "RubyGems",
+    "search": "rails"
+  },
+  {
+    "package_id": "rails-html-sanitizer",
+    "name": "rails-html-sanitizer",
+    "description": "HTML sanitization for Rails applications",
+    "downloads": 752572137,
+    "version": "1.7.2",
+    "version_downloads": 13569091,
+    "authors": "Rafael Mendonça França, Kasper Timm Hansen, Mike Dalessio",
+    "licenses": [
+      "MIT"
+    ],
+    "project_uri": "https://rubygems.org/gems/rails-html-sanitizer",
+    "source_code_uri": "https://github.com/rails/rails-html-sanitizer/tree/v1.7.2",
+    "homepage_uri": "https://github.com/rails/rails-html-sanitizer",
+    "documentation_uri": "https://www.rubydoc.info/gems/rails-html-sanitizer/1.7.2",
+    "source": "RubyGems",
+    "search": "rails"
+  }
+]

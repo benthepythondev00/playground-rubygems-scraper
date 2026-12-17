@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data:; base-uri 'none'; form-action 'none'">
+<title>RubyGems JSON schema explorer and Apify code samples</title>
+<meta name="description" content="Inspect RubyGems package metadata and compare gem downloads by version. Build Apify JSON, Python and cURL requests offline with a spending limit.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"RubyGems JSON schema explorer","applicationCategory":"DeveloperApplication","operatingSystem":"Any with a modern browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"about":{"@type":"SoftwareApplication","name":"RubyGems Scraper","url":"https://apify.com/benthepythondev/rubygems-scraper"}}</script>
+<style>__STYLE__</style>
+</head>
+<body>
+<header><div class="wrap line">
+<h1><svg aria-hidden="true" viewBox="0 0 40 40" width="38" height="38" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><path d="M12 5H8L3 20l5 15h4M28 5h4l5 15-5 15h-4M10 17l5-6h10l5 6-10 13zM10 17h20M20 30l-4-13 4-6 4 6z"/></svg>RubyGems schema explorer</h1>
+<a href="https://apify.com/benthepythondev/rubygems-scraper" target="_blank" rel="noopener noreferrer">RubyGems Scraper on Apify</a>
+</div></header>
+<noscript>Enable JavaScript to inspect the bundled rows.</noscript>
+<main class="wrap">
+<section aria-labelledby="out">
+<div class="line"><h2 id="out">Package data</h2><button id="load">Open JSON file</button></div>
+<input type="file" id="file" accept=".json,application/json" hidden>
+<p id="source"></p><p role="alert" id="fileError"></p>
+<div class="picker"><label for="gem">Gem</label><select id="gem"></select><button id="reset" hidden>Use sample</button></div>
+<div class="comparison">
+<div class="line"><strong id="version"></strong><strong id="percent"></strong></div>
+<div class="track"><div id="fill"></div></div>
+<div class="line numbers"><span id="part"></span><span id="total"></span></div>
+</div>
+<div class="line"><h3 id="count">Row fields</h3><input type="search" id="filter" placeholder="Find a field" aria-label="Find a field"></div>
+<p class="hint">Select a field for its type and meaning.</p>
+<div id="fields"></div>
+</section>
+<section aria-labelledby="req">
+<h2 id="req">Build a request</h2>
+<p>Editing these inputs updates the code. The saved results stay unchanged.</p>
+<div class="inputs">
+<label>Search query<input id="query" value="rails" spellcheck="false"></label>
+<label>Max results<input type="number" id="max" min="1" max="200" value="3"></label>
+</div>
+<p id="error" role="alert"></p>
+<p>Choose 1 to 200 results. The Actor reads one RubyGems page, so you may get fewer.</p>
+<div class="line tabs" role="group" aria-label="Code sample">
+<button data-file="input.json" aria-pressed="true">JSON</button>
+<button data-file="gems.py" aria-pressed="false">Python</button>
+<button data-file="gems.sh" aria-pressed="false">cURL</button>
+</div>
+<pre tabindex="0" id="code" aria-label="Generated code"></pre>
+<div class="actions"><button id="save">Save input.json</button><button id="copy">Copy</button><span id="notice" role="status"></span></div>
+<p id="help"></p>
+<div class="price">
+<div class="line"><h3>API spending limit</h3><strong id="cost" aria-live="polite"></strong></div>
+<p>Free plan rates at 512 MB. One start costs $0.00005 and each saved row costs $0.002. Python and cURL include the limit. JSON alone has no spending limit.</p>
+<a href="https://apify.com/benthepythondev/rubygems-scraper/pricing">Check current pricing</a>
+</div>
+<details class="schemas"><summary>Inspect JSON schemas</summary>
+<label>Schema<select id="schema"><option value="input">Actor input</option><option value="dataset">Dataset view</option><option value="output">Output links</option><option value="row">Row types (derived)</option></select></label>
+<pre id="raw" tabindex="0"></pre><button id="export">Save schema</button>
+</details>
+</section>
+</main>
+<footer class="wrap">Actor build 1.0.4. The bundled rows come from a local run against RubyGems on 17 December 2026. Files stay in this browser.</footer>
+<script>__SCRIPT__</script>
+</body></html>

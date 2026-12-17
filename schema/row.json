@@ -1,0 +1,105 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RubyGems dataset item (derived from Actor mapping)",
+  "type": "object",
+  "required": [
+    "source",
+    "name",
+    "version"
+  ],
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Gem name as published on RubyGems."
+    },
+    "version": {
+      "type": "string",
+      "description": "Version returned for this search match. Keep it as text."
+    },
+    "downloads": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Downloads across all versions of this gem."
+    },
+    "version_downloads": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "Downloads for the version shown in this row."
+    },
+    "licenses": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "description": "License identifiers supplied by the publisher. Empty does not establish a license.",
+      "items": {
+        "type": "string"
+      }
+    },
+    "authors": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Publisher supplied author list."
+    },
+    "description": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Gem summary with whitespace collapsed."
+    },
+    "package_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Same gem name as name in this build."
+    },
+    "project_uri": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "RubyGems listing for this gem."
+    },
+    "source_code_uri": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Source repository or release tree, when supplied."
+    },
+    "homepage_uri": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Project website reported by the publisher."
+    },
+    "documentation_uri": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Documentation link for the gem."
+    },
+    "source": {
+      "type": "string",
+      "description": "Registry label set by the Actor.",
+      "const": "RubyGems"
+    },
+    "search": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "Query that produced the match."
+    }
+  }
+}

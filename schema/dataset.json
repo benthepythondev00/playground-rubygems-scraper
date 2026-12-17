@@ -1,0 +1,57 @@
+{
+  "actorSpecification": 1,
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "transformation": {
+        "fields": [
+          "name",
+          "package_id",
+          "version",
+          "description",
+          "downloads",
+          "version_downloads",
+          "authors",
+          "project_uri"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "name": {
+            "label": "Name",
+            "format": "text"
+          },
+          "package_id": {
+            "label": "Package Id",
+            "format": "text"
+          },
+          "version": {
+            "label": "Version",
+            "format": "text"
+          },
+          "description": {
+            "label": "Description",
+            "format": "text"
+          },
+          "downloads": {
+            "label": "Downloads",
+            "format": "number"
+          },
+          "version_downloads": {
+            "label": "Version Downloads",
+            "format": "number"
+          },
+          "authors": {
+            "label": "Authors",
+            "format": "text"
+          },
+          "project_uri": {
+            "label": "Project Uri",
+            "format": "link"
+          }
+        }
+      }
+    }
+  }
+}

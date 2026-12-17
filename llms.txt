@@ -1,0 +1,11 @@
+# RubyGems Scraper JSON schema explorer
+
+> Offline tool for inspecting RubyGems package metadata and generating Apify API requests. Each query reads one results page. The version share divides version_downloads by downloads.
+
+## References
+
+- [RubyGems Scraper on Apify](https://apify.com/benthepythondev/rubygems-scraper)
+- [Actor input](schema/input.json)
+- [Derived row schema](schema/row.json)
+- [Local Rails example](examples/rails.json)
+- [Python preview and optional paid request](examples/gems.py)

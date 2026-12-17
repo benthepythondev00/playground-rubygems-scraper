@@ -1,0 +1,79 @@
+@font-face{font-family:Plex;src:url(data:font/woff2;base64,__FONT__) format("woff2");font-weight:100 700}
+:root{--ink:#1d273b;--ruby:#ab2046;--rule:#d8dfe6;--muted:#526177;--wash:#f3f6fa;--link:#185497}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:16px/1.48 Plex,Arial,sans-serif}
+.wrap{width:min(1200px,92%);margin:auto}
+header{border-bottom:1px solid var(--rule)}
+header .line{min-height:80px}
+h1,h2,h3,p,pre{margin:0}
+h1,.line,.actions,.picker{display:flex;align-items:center;gap:12px}
+h1{font-size:23px;letter-spacing:-.6px;font-weight:600;line-height:1.15}
+svg{color:var(--ruby);flex:none}
+.line{justify-content:space-between;flex-wrap:wrap}
+a{color:var(--link);text-underline-offset:4px}
+a:hover{text-decoration-thickness:2px}
+main{display:grid;grid-template-columns:54% 46%;padding:36px 0}
+section{min-width:0;padding-right:44px}
+section+section{padding:0 0 0 44px;border-left:1px solid var(--rule)}
+h2{font-size:29px;font-weight:570;line-height:44px;letter-spacing:-.9px}
+h3{font-size:19px;font-weight:600}
+p,footer{font-size:15px;color:var(--muted);max-width:75ch;margin:8px 0 20px}
+button,input,select{font:inherit;color:inherit;background:white;border:1px solid #99a7b9;border-radius:6px;min-height:44px;padding:8px 13px;min-width:0}
+button,summary,label{font-weight:550}
+button,summary,select{cursor:pointer}
+button:hover,summary:hover{background:var(--wash)}
+button:disabled{opacity:.55;cursor:default}
+input,select{display:block;width:100%;margin-top:5px;font-weight:400}
+.picker select,#filter{margin:0}
+#filter{width:44%;font-size:15px}
+.picker select{flex:1}
+:focus-visible{outline:3px solid var(--link);outline-offset:3px}
+.comparison{margin:20px 0 30px;background:#fcf1f3;padding:18px 22px 20px;border-radius:9px;font-variant-numeric:tabular-nums}
+#percent,#cost{color:var(--ruby);font-size:23px;font-weight:600}
+.track{height:12px;margin:12px 0;background:#e6c6d0;border-radius:3px;overflow:hidden}
+#fill{height:100%;background:var(--ruby)}
+.numbers,.hint{font-size:14px}
+.hint{margin:6px 0 14px}
+#fields details,.schemas{border-top:1px solid var(--rule)}
+summary{padding:13px 0;overflow-wrap:anywhere}
+#fields summary{display:grid;align-items:baseline;grid-template-columns:14px 34% 1fr;gap:8px;font-size:15px;font-weight:400}
+#fields summary:before{content:"";width:6px;height:6px;border:solid var(--muted);border-width:0 2px 2px 0;transform:rotate(-45deg)}
+#fields details[open] summary:before{transform:rotate(45deg)}
+code,pre{font:14px/1.6 "SFMono-Regular",Consolas,"Liberation Mono",monospace}
+code{font-weight:600}
+#fields span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+#fields p,#version{overflow-wrap:anywhere}
+.inputs{display:grid;grid-template-columns:1fr 132px;gap:14px}
+.tabs{justify-content:start;gap:4px;border-bottom:1px solid var(--rule)}
+.tabs button{border:0;border-bottom:3px solid transparent;border-radius:0}
+.tabs [aria-pressed=true]{color:var(--ruby);border-color:currentColor}
+pre{background:var(--wash);padding:18px;white-space:pre-wrap;overflow-wrap:anywhere;max-height:335px;overflow:auto;tab-size:2;margin-bottom:16px}
+.actions{flex-wrap:wrap}
+#save{background:var(--ruby);color:white;border-color:var(--ruby)}
+#save:hover{background:#841638}
+#help{margin:15px 0 25px}
+.price{border-top:1px solid var(--rule);padding:22px 0}
+.price p{margin-bottom:10px}
+.schemas pre{margin-top:12px}
+[role=alert]{color:#a0132e;font-weight:550}
+[role=alert]:empty{display:none}
+footer.wrap{border-top:1px solid var(--rule);padding:22px 0}
+@media(max-width:900px){
+main{display:flex;flex-direction:column;gap:28px;padding:24px 0}
+section,section+section{padding:0;border:0}
+section+section{order:-1}
+header .line{padding:16px 0;gap:8px}
+h1{font-size:21px;gap:8px}
+h2{font-size:24px}
+.comparison{padding:12px}
+.numbers{gap:4px}
+#fields summary{grid-template-columns:10px 1fr;gap:4px 10px}
+#fields span{grid-column:2}
+.inputs{grid-template-columns:1fr 112px}
+.picker{flex-wrap:wrap}
+.picker select{min-width:150px}
+}
+
+[hidden]{display:none}
+footer.wrap{max-width:1200px}
+input::placeholder{color:var(--muted)}
